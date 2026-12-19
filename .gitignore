@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/Info.plist
+!/build.sh
+!/main.swift
+!/Capture.swift
+!/README.md
+!/README.ja.md
+!/LICENSE

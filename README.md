@@ -1,0 +1,76 @@
+# QuickLookSeek
+
+[日本語](README.ja.md)
+
+**Seek through videos in macOS Quick Look with the arrow keys.** Select a video in Finder, press Space, then tap → to skip 15 seconds. Press C to save a frame beside the video.
+
+QuickLookSeek lives in the menu bar. It uses Finder’s own preview and has no third-party dependencies.
+
+## Keyboard shortcuts
+
+| Key | Action |
+| --- | --- |
+| ← / → | Skip back / forward 15 seconds |
+| ← ← / → → | Tap twice within 0.3 seconds to skip 60 seconds total |
+| Shift + ← | Jump halfway from here to the start |
+| Shift + → | Jump halfway from here to the end |
+| C | Save the current frame as a PNG |
+
+The first tap moves immediately. A second tap in the same direction adds 45 seconds. ↑ and ↓ stay available for file selection.
+
+### Zeno Seek
+
+Hold Shift and tap an arrow to cover half the distance to that end of the video. Each tap makes a smaller jump, which is handy for finding a scene near the credits.
+
+On a 10-minute video, starting at 5:00 each time, try either direction.
+
+```text
+Shift + →    5:00  →  7:30  →  8:45  →  9:22.5
+Shift + ←    5:00  →  2:30  →  1:15  →  0:37.5
+```
+
+## Build and run
+
+Use a Mac with recent Xcode Command Line Tools. Run `xcode-select --install` if needed.
+
+```sh
+git clone https://github.com/almondous/QuickLookSeek.git
+cd QuickLookSeek
+./build.sh
+open build/QuickLookSeek.app
+```
+
+The script compiles Swift, signs the app locally, verifies the signature and runs tests for seek calculations and double taps. These tests do not drive Finder.
+
+1. In **System Settings → Privacy & Security**, open **Accessibility** or **Device Control and Data Access**. Add the built app with **+** and enable it. If you prefer Applications, move the app there before granting access and launch that copy.
+2. Select a local video in Finder and press **Space**. Keep Finder in front.
+3. When the menu bar changes from `↔15` to `←15→`, try the shortcuts. The menu messages are in Japanese.
+
+## Capture and troubleshooting
+
+- **PNG ✓** means a frame was saved, for example `movie_00-01-00.png`. Repeated captures add `_2`, `_3`, and so on. **PNG !** means capture failed. Click the menu bar item for details.
+- Capture reads the video with AVFoundation, so playback controls and the pointer stay out of the image. Finder must expose the source file and its folder must be writable. Timeline rounding can affect frame accuracy.
+- If the controls are hidden, the pointer may briefly move to reveal them. QuickLookSeek tries to restore it if you haven't moved it yourself.
+- Detection depends on the Quick Look controls exposed by macOS. Some previews may not work. If the app stays idle, check the permission, especially after moving or rebuilding the app.
+
+## Privacy and removal
+
+Accessibility grants broad control over other apps. QuickLookSeek uses it to inspect Finder’s selection and operate Quick Look. It registers shortcuts while it detects a matching preview in the foreground. It makes no network requests. PNGs saved in synced folders may sync through your file provider.
+
+To uninstall, choose **QuickLookSeekを終了** in the menu, remove the permission and delete the app.
+
+## Why “Zeno Seek”?
+
+In [Zeno’s Achilles and the Tortoise](https://plato.stanford.edu/entries/paradox-zeno/), the tortoise gets a head start. Whenever Achilles reaches the spot the tortoise just occupied, it has already moved ahead. How can he ever catch it?
+
+Here Achilles (A) runs twice as fast as the tortoise (T). Read each row as a snapshot of the same track.
+
+```text
+A---------------T                 gap 16
+                A-------T         gap  8
+                        A---T     gap  4
+                            A-T   gap  2
+                              AT  gap  1
+```
+
+The shrinking gap inspired the name. With Shift + →, the gap is the time left to play.
