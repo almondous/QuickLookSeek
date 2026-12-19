@@ -2,7 +2,9 @@
 
 [日本語](README.ja.md)
 
-**Seek through videos in macOS Quick Look with the arrow keys.** Select a video in Finder, press Space, then tap → to skip 15 seconds. Press C to save a frame beside the video.
+**Watching a video in macOS Quick Look? Tap → to skip ahead 15 seconds or ← to go back 15 seconds.**
+
+The arrow keys work even when the playback controls are hidden. Press **C** to save a PNG frame next to the video.
 
 QuickLookSeek lives in the menu bar. It uses Finder’s own preview and has no third-party dependencies.
 
@@ -69,8 +71,9 @@ The script compiles Swift, signs the app locally, verifies the signature and run
 ## First launch
 
 1. In **System Settings → Privacy & Security**, open **Accessibility** or **Device Control and Data Access**. Add the built app with **+** and enable it. If you prefer Applications, move the app there before granting access and launch that copy.
-2. Select a local video in Finder and press **Space**. Keep Finder in front.
-3. When the menu bar changes from `↔15` to `←15→`, try the shortcuts. The menu messages are in Japanese.
+2. While previewing a video in Finder, tap **→** to skip ahead 15 seconds.
+
+Look for **←15→** in the menu bar to see when QuickLookSeek is ready. Use ↑ or ↓ to switch videos, then keep seeking with the left and right arrows. The menu messages are in Japanese.
 
 ## Capture and troubleshooting
 
