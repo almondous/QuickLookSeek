@@ -4,7 +4,7 @@
 
 **Watching a video in macOS Quick Look? Tap → to skip ahead 15 seconds or ← to go back 15 seconds.**
 
-The arrow keys work even when the playback controls are hidden. Press **C** to capture the current frame and save it as a PNG in the same folder as the video.
+See a frame you like? Press **c** to save it as a PNG in the same folder as the video.
 
 QuickLookSeek lives in the menu bar. It uses Finder’s own preview and has no third-party dependencies.
 
@@ -18,7 +18,7 @@ QuickLookSeek lives in the menu bar. It uses Finder’s own preview and has no t
 | ← ← (within 0.3 seconds) | Skip back 60 seconds total |
 | Shift + → | Jump halfway from here to the end |
 | Shift + ← | Jump halfway from here to the start |
-| C | Save the current frame as a PNG |
+| c | Save the current frame as a PNG |
 
 The first tap moves immediately. A second tap in the same direction adds 45 seconds. ↑ and ↓ stay available for file selection.
 
