@@ -6,7 +6,7 @@
 
 See a frame you like? Press **c** to save it as a PNG in the same folder as the video.
 
-QuickLookSeek lives in the menu bar. It uses Finder’s own preview and has no third-party dependencies.
+When QuickLookSeek starts, look for **↔15** in the menu bar at the top right of your Mac screen, near the clock.
 
 ## Keyboard shortcuts
 
@@ -75,7 +75,14 @@ The script compiles Swift, signs the app locally, verifies the signature and run
 1. In **System Settings → Privacy & Security**, open **Accessibility** or **Device Control and Data Access**. Add the built app with **+** and enable it. If you prefer Applications, move the app there before granting access and launch that copy.
 2. While previewing a video in Finder, tap **→** to skip ahead 15 seconds.
 
-Look for **←15→** in the menu bar to see when QuickLookSeek is ready. Use ↑ or ↓ to switch videos, then keep seeking with → and ←. The menu messages are in Japanese.
+## Menu bar icon and how to quit
+
+| Icon | Status |
+| --- | --- |
+| `↔15` | Standing by |
+| `←15→` | Keyboard shortcuts are ready in Quick Look |
+
+**To quit**, click `↔15` or `←15→` at the top right of the screen and choose **QuickLookSeekを終了** (Quit QuickLookSeek) at the bottom of the menu.
 
 ## Capture and troubleshooting
 
