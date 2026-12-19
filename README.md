@@ -112,4 +112,4 @@ A---------------T                 gap 16
                               AT  gap  1
 ```
 
-The shrinking gap inspired the name. With Shift + →, the gap is the time left to play.
+Zeno Seek (Shift + →) applies the same idea to video playback. Each tap cuts the remaining time in half.
