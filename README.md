@@ -14,13 +14,15 @@ QuickLookSeek lives in the menu bar. It uses Finder’s own preview and has no t
 | --- | --- |
 | → | Skip forward 15 seconds |
 | ← | Skip back 15 seconds |
-| → → (within 0.3 seconds) | Skip forward 60 seconds total |
-| ← ← (within 0.3 seconds) | Skip back 60 seconds total |
+| Double-tap → | Skip forward 60 seconds total |
+| Double-tap ← | Skip back 60 seconds total |
 | Shift + → | Jump halfway from here to the end |
 | Shift + ← | Jump halfway from here to the start |
 | c | Save the current frame as a PNG |
 
-Tap an arrow key once to skip 15 seconds. Tap the same key twice within 0.3 seconds to skip 60 seconds total. ↑ and ↓ stay available for file selection.
+**Double-tap** means pressing the same arrow key twice within 0.3 seconds, like double-clicking a mouse.
+
+↑ and ↓ stay available for file selection.
 
 ### Zeno Seek
 
