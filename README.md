@@ -84,7 +84,7 @@ The script compiles Swift, signs the app locally, verifies the signature and run
 
 Click the menu bar icon to see the result of your most recent action.
 
-**To quit**, click `↔15` or `←15→` at the top right of the screen and choose **QuickLookSeekを終了** (Quit QuickLookSeek) at the bottom of the menu.
+**To quit**, click the `↔15` icon in the menu bar and choose **QuickLookSeekを終了** (Quit QuickLookSeek) at the bottom of the menu.
 
 ## Capture and troubleshooting
 
