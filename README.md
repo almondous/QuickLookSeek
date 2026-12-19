@@ -22,8 +22,6 @@ QuickLookSeek lives in the menu bar. It uses Finder’s own preview and has no t
 
 **Double-tap** means pressing the same arrow key twice within 0.3 seconds, like double-clicking a mouse.
 
-↑ and ↓ stay available for file selection.
-
 ### Zeno Seek
 
 Hold Shift and tap an arrow to cover half the distance to that end of the video. Each tap makes a smaller jump, which is handy for finding a scene near the credits.
