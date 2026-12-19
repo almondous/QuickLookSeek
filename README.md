@@ -20,7 +20,7 @@ QuickLookSeek lives in the menu bar. It uses Finder’s own preview and has no t
 | Shift + ← | Jump halfway from here to the start |
 | c | Save the current frame as a PNG |
 
-The first tap moves immediately. A second tap in the same direction adds 45 seconds. ↑ and ↓ stay available for file selection.
+Tap an arrow key once to skip 15 seconds. Tap the same key twice within 0.3 seconds to skip 60 seconds total. ↑ and ↓ stay available for file selection.
 
 ### Zeno Seek
 
