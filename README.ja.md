@@ -29,9 +29,33 @@ Shift + →    5:00  →  7:30  →  8:45  →  9:22.5
 Shift + ←    5:00  →  2:30  →  1:15  →  0:37.5
 ```
 
-## ビルドと起動
+## 動作環境とインストール
 
-新しいXcode Command Line Toolsが入ったMacで、ターミナルから実行します。未導入の場合は先に `xcode-select --install` を実行してください。
+[QuickLookSeek v1.0.0 のZIPをダウンロード](https://github.com/almondous/QuickLookSeek/releases/download/v1.0.0/QuickLookSeek.zip)して展開し、アプリを「アプリケーション」に移して起動します。開発ツールは不要です。起動後は[初期設定](#初期設定)に進んでください。
+
+| 項目 | v1.0.0 の配布版 |
+| --- | --- |
+| 対象OS | macOS 13.0以降を指定してビルド。全バージョンでの動作は未確認 |
+| CPU | Universal 2（Apple Silicon `arm64`、Intel `x86_64`） |
+| 動作確認 | Apple M4 Pro、macOS 27.2.1（26B131）でZIP展開後の起動と自己テストを確認。Intelでの実行は未検証 |
+| 必要な権限 | FinderのQuick Lookを操作するためのアクセシビリティ権限 |
+| 動画 | FinderのQuick Lookで再生できる動画。PNG保存にはAVFoundationで読み取れる元動画と書き込み可能な保存先が必要 |
+
+配布版はアドホック署名済みで、Appleの公証は未取得です。起動がブロックされた場合は[Appleの案内](https://support.apple.com/ja-jp/102445)をご確認ください。
+
+## ソースからビルドする場合
+
+### v1.0.0 のビルド環境
+
+| 項目 | 使用した環境 |
+| --- | --- |
+| ビルドしたMac | Apple M4 Pro、macOS 27.2.1（26B131） |
+| 開発ツール | Xcode Command Line Tools 27.2（27.2.0.0.1792721180） |
+| SDK | macOS 27.2（26B118） |
+| コンパイラ | Apple Swift 6.4.2、Swift 5言語モード、最適化あり（`-swift-version 5 -O`） |
+| 配布用ビルド | `arm64-apple-macos13.0` と `x86_64-apple-macos13.0` を個別にコンパイルし、`lipo` で結合後に `codesign` で署名 |
+
+通常の `./build.sh` は実行したMac向けにビルドし、対象OSのバージョンはコンパイラの既定値を使います。上記の環境ではarm64、macOS 27.2が既定です。Command Line Toolsが未導入の場合は先に `xcode-select --install` を実行してください。
 
 ```sh
 git clone https://github.com/almondous/QuickLookSeek.git
@@ -41,6 +65,8 @@ open build/QuickLookSeek.app
 ```
 
 ビルド時にローカル署名と署名の検証を行い、移動先の計算と連続押しの判定をテストします。Finderの実操作はテストに含まれません。
+
+## 初期設定
 
 1. 「システム設定」→「プライバシーとセキュリティ」から「アクセシビリティ」または「デバイス制御とデータアクセス」を開き、＋でビルドしたアプリを追加して許可します。「アプリケーション」に置く場合は、許可する前に移動し、移動先から起動してください。
 2. Finderでローカルの動画を選び、スペースキーでQuick Lookを開きます。Finderを前面にしたままにします。

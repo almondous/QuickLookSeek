@@ -29,9 +29,33 @@ Shift + →    5:00  →  7:30  →  8:45  →  9:22.5
 Shift + ←    5:00  →  2:30  →  1:15  →  0:37.5
 ```
 
-## Build and run
+## System requirements and installation
 
-Use a Mac with recent Xcode Command Line Tools. Run `xcode-select --install` if needed.
+[Download QuickLookSeek v1.0.0](https://github.com/almondous/QuickLookSeek/releases/download/v1.0.0/QuickLookSeek.zip), unzip it, move the app to Applications and open it. No developer tools are needed. Continue to [First launch](#first-launch).
+
+| Requirement | v1.0.0 release |
+| --- | --- |
+| macOS | Deployment target 13.0. Compatibility across all later versions is unverified. |
+| CPU | Universal 2 with Apple Silicon (`arm64`) and Intel (`x86_64`) |
+| Tested on | Apple M4 Pro running macOS 27.2.1 (26B131). Launch and self-tests passed after extraction. Intel execution is unverified. |
+| Permission | Accessibility access to control Quick Look in Finder |
+| Video | Playable in Finder’s Quick Look. PNG capture also requires an AVFoundation-readable source and a writable destination folder. |
+
+The release is ad-hoc signed and has not been notarized by Apple. If macOS blocks launch, see [Apple’s guidance](https://support.apple.com/en-us/102445).
+
+## Building from source
+
+### v1.0.0 build environment
+
+| Component | Version or setting |
+| --- | --- |
+| Host | Apple M4 Pro running macOS 27.2.1 (26B131) |
+| Developer tools | Xcode Command Line Tools 27.2 (27.2.0.0.1792721180) |
+| SDK | macOS 27.2 (26B118) |
+| Compiler | Apple Swift 6.4.2 in Swift 5 language mode with optimization (`-swift-version 5 -O`) |
+| Release packaging | Compiled separately for `arm64-apple-macos13.0` and `x86_64-apple-macos13.0`, combined with `lipo` and signed with `codesign` |
+
+The standard `./build.sh` builds for the host architecture and uses the compiler’s default deployment target. On the host above, these were arm64 and macOS 27.2. Install Command Line Tools with `xcode-select --install` if needed.
 
 ```sh
 git clone https://github.com/almondous/QuickLookSeek.git
@@ -41,6 +65,8 @@ open build/QuickLookSeek.app
 ```
 
 The script compiles Swift, signs the app locally, verifies the signature and runs tests for seek calculations and double taps. These tests do not drive Finder.
+
+## First launch
 
 1. In **System Settings → Privacy & Security**, open **Accessibility** or **Device Control and Data Access**. Add the built app with **+** and enable it. If you prefer Applications, move the app there before granting access and launch that copy.
 2. Select a local video in Finder and press **Space**. Keep Finder in front.
