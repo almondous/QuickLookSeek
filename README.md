@@ -82,11 +82,12 @@ The script compiles Swift, signs the app locally, verifies the signature and run
 | `↔15` | Standing by |
 | `←15→` | Keyboard shortcuts are ready in Quick Look |
 
+Click the menu bar icon to see the result of your most recent action.
+
 **To quit**, click `↔15` or `←15→` at the top right of the screen and choose **QuickLookSeekを終了** (Quit QuickLookSeek) at the bottom of the menu.
 
 ## Capture and troubleshooting
 
-- **PNG ✓** means a frame was saved, for example `movie_00-01-00.png`. Repeated captures add `_2`, `_3`, and so on. **PNG !** means capture failed. Click the menu bar item for details.
 - Capture reads the video with AVFoundation, so playback controls and the pointer stay out of the image. Finder must expose the source file and its folder must be writable. Timeline rounding can affect frame accuracy.
 - If the controls are hidden, the pointer may briefly move to reveal them. QuickLookSeek tries to restore it if you haven't moved it yourself.
 - Detection depends on the Quick Look controls exposed by macOS. Some previews may not work. If the app stays idle, check the permission, especially after moving or rebuilding the app.
