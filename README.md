@@ -12,8 +12,10 @@ QuickLookSeek lives in the menu bar. It uses Finder’s own preview and has no t
 
 | Key | Action |
 | --- | --- |
-| ← / → | Skip back / forward 15 seconds |
-| ← ← / → → | Tap twice within 0.3 seconds to skip 60 seconds total |
+| ← | Skip back 15 seconds |
+| → | Skip forward 15 seconds |
+| ← ← (within 0.3 seconds) | Skip back 60 seconds total |
+| → → (within 0.3 seconds) | Skip forward 60 seconds total |
 | Shift + ← | Jump halfway from here to the start |
 | Shift + → | Jump halfway from here to the end |
 | C | Save the current frame as a PNG |
