@@ -2,7 +2,7 @@
 
 [日本語](README.ja.md)
 
-**Skipping through a video in Quick Look is easy! Tap → to jump ahead 15 seconds or ← to go back 15 seconds.**
+**Skipping through a video in Quick Look on your Mac is easy! Tap → to jump ahead 15 seconds or ← to go back 15 seconds.**
 
 See a frame you like? Press **c** to save it as a PNG in the same folder as the video.
 
