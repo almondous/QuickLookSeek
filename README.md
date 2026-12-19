@@ -12,12 +12,12 @@ QuickLookSeek lives in the menu bar. It uses Finder’s own preview and has no t
 
 | Key | Action |
 | --- | --- |
-| ← | Skip back 15 seconds |
 | → | Skip forward 15 seconds |
-| ← ← (within 0.3 seconds) | Skip back 60 seconds total |
+| ← | Skip back 15 seconds |
 | → → (within 0.3 seconds) | Skip forward 60 seconds total |
-| Shift + ← | Jump halfway from here to the start |
+| ← ← (within 0.3 seconds) | Skip back 60 seconds total |
 | Shift + → | Jump halfway from here to the end |
+| Shift + ← | Jump halfway from here to the start |
 | C | Save the current frame as a PNG |
 
 The first tap moves immediately. A second tap in the same direction adds 45 seconds. ↑ and ↓ stay available for file selection.
@@ -75,7 +75,7 @@ The script compiles Swift, signs the app locally, verifies the signature and run
 1. In **System Settings → Privacy & Security**, open **Accessibility** or **Device Control and Data Access**. Add the built app with **+** and enable it. If you prefer Applications, move the app there before granting access and launch that copy.
 2. While previewing a video in Finder, tap **→** to skip ahead 15 seconds.
 
-Look for **←15→** in the menu bar to see when QuickLookSeek is ready. Use ↑ or ↓ to switch videos, then keep seeking with the left and right arrows. The menu messages are in Japanese.
+Look for **←15→** in the menu bar to see when QuickLookSeek is ready. Use ↑ or ↓ to switch videos, then keep seeking with → and ←. The menu messages are in Japanese.
 
 ## Capture and troubleshooting
 
