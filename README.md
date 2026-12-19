@@ -6,8 +6,6 @@
 
 See a frame you like? Press **c** to save it as a PNG in the same folder as the video.
 
-When QuickLookSeek starts, look for **↔15** in the menu bar at the top right of your Mac screen, near the clock.
-
 ## Keyboard shortcuts
 
 | Key | Action |
@@ -76,6 +74,8 @@ The script compiles Swift, signs the app locally, verifies the signature and run
 2. While previewing a video in Finder, tap **→** to skip ahead 15 seconds.
 
 ## Menu bar icon and how to quit
+
+When QuickLookSeek starts, look for **↔15** in the menu bar at the top right of your Mac screen, near the clock.
 
 | Icon | Status |
 | --- | --- |
